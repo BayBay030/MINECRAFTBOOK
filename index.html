@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>麥塊指令手冊</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f3e9;color:#202e23;font:16px/1.6 "Microsoft JhengHei",sans-serif}main{max-width:1020px;margin:auto;padding:40px 22px}header{background:#183b32;color:#fff;position:relative;isolation:isolate;overflow:hidden;padding:35px 32px;border-bottom:6px solid #93b663}canvas{position:absolute;inset:0 0 0 auto;width:48%;height:100%;image-rendering:pixelated;z-index:-1}h1{font-size:clamp(30px,5vw,52px);margin:0;letter-spacing:.04em}header p{margin:6px 0 0;color:#deeadc;max-width:54%}.toolbar,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.toolbar{justify-content:space-between;margin:22px 0}.edition{display:flex;gap:3px;background:#e0e5d7;padding:4px}button{font:inherit;color:inherit;cursor:pointer;border:0}.edition button,nav button{background:transparent;padding:6px 14px;font-weight:bold}.edition [aria-pressed=true]{background:white;box-shadow:0 1px 3px #22332230}nav{gap:4px;border-bottom:1px solid #bcc7b8}nav button{padding:10px 15px;border-bottom:3px solid transparent}nav [aria-pressed=true]{color:#215c43;border-color:#368360}h2{margin:23px 0 2px}p{margin:0 0 12px}.syntax{background:#e3e8dc;padding:10px 15px;margin-bottom:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{position:relative;text-align:left;background:#fffef8;padding:16px 42px 16px 17px;border:1px solid #c2cabb;box-shadow:0 2px #d9dfd1}.card:hover{background:#f5fae9;border-color:#51805d}.card b,.card code{display:block}.card code{font:14px/1.6 Consolas,monospace;color:#37674e;overflow-wrap:anywhere;margin-top:4px}.card svg{position:absolute;width:18px;right:15px;top:20px}.notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#203e32;color:white;padding:8px 17px;max-width:95vw;width:max-content}.notice:empty{display:none}button:focus-visible{outline:3px solid #d68427;outline-offset:2px}@media(max-width:650px){main{padding:14px 12px}.grid{grid-template-columns:1fr}header{padding:22px 16px}header p{max-width:75%}canvas{opacity:.5;width:36%}nav button{padding:8px}.toolbar{align-items:flex-start}}
-select{font:inherit;padding:6px 10px;color:#203e32;background:#fffef8;border:1px solid #899c87}#equipment:not([hidden]){display:block;margin:0 0 14px}#recipes h3{margin:24px 0 6px}#recipes details{border:1px solid #c2cabb;background:#fffef8;margin:5px 0}#recipes summary{cursor:pointer;font-weight:bold;padding:10px 15px}#recipes details[open] summary{border-bottom:1px solid #d1d9ca}.recipeBody{padding:14px;display:grid;grid-template-columns:minmax(215px,1fr) 2fr;gap:16px}.slots,.supplies{margin-top:6px;display:grid;gap:4px}.slots{grid-template-columns:repeat(3,1fr)}.slots span{display:grid;place-items:center;text-align:center;background:#e4ecdf;padding:5px;min-height:44px;font-size:14px}.slots .empty{background:#f2f3ed;color:#72836f}.supplies{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.ingredient{padding:6px 10px}#recipes details p{margin:0;padding:0 14px 15px}@media(max-width:650px){.recipeBody{grid-template-columns:1fr}}</style><main><header><canvas width="168" height="64" aria-hidden="true"></canvas><h1>麥塊指令手冊</h1><p>點一下指令，貼到遊戲聊天室後按 Enter。</p></header><div class="toolbar"><span>世界需開啟作弊或擁有指令權限。</span><div class="edition" aria-label="遊戲版本"></div></div><nav aria-label="指令分類"></nav><section id="commands"><h2></h2><p id="hint"></p><div class="syntax"></div><label id="equipment">裝備套組　<select aria-label="裝備套組"></select></label><div class="grid"></div></section><section id="recipes" hidden><h2>進階合成</h2><p>選成品查看擺法，每格放一份材料，橫線代表留空。材料數量是一輪合成的用量。</p><h3>裝備與升級</h3><details><summary>附魔台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span class="empty" aria-label="空格">—</span><span>書</span><span class="empty" aria-label="空格">—</span><span>鑽石</span><span>黑曜石</span><span>鑽石</span><span>黑曜石</span><span>黑曜石</span><span>黑曜石</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製書材料指令"><b>書 × 1</b><code>/give @s book 1</code></button><button class="card ingredient" aria-label="複製鑽石材料指令"><b>鑽石 × 2</b><code>/give @s diamond 2</code></button><button class="card ingredient" aria-label="複製黑曜石材料指令"><b>黑曜石 × 4</b><code>/give @s obsidian 4</code></button></div></div></div><p>先用 3 張紙和 1 張皮革做成書。附魔台做好後，可在相隔一格的位置擺書櫃來提高附魔等級。</p></details>
+select{font:inherit;padding:6px 10px;color:#203e32;background:#fffef8;border:1px solid #899c87}#equipment:not([hidden]){display:block;margin:0 0 14px}#recipes h3{margin:24px 0 6px}#recipes details{border:1px solid #c2cabb;background:#fffef8;margin:5px 0}#recipes summary{cursor:pointer;font-weight:bold;padding:10px 15px}#recipes details[open] summary{border-bottom:1px solid #d1d9ca}.recipeBody{padding:14px;display:grid;grid-template-columns:minmax(215px,1fr) 2fr;gap:16px}.slots,.supplies{margin-top:6px;display:grid;gap:4px}.slots{grid-template-columns:repeat(3,1fr)}.slots span{display:grid;place-items:center;text-align:center;background:#e4ecdf;padding:5px;min-height:44px;font-size:14px}.slots .empty{background:#f2f3ed;color:#72836f}.supplies{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.ingredient{padding:6px 10px}#recipes details p{margin:0;padding:0 14px 15px}@media(max-width:650px){.recipeBody{grid-template-columns:1fr}}#mapGuide dl{background:#e4ebde;padding:14px 18px;line-height:1.7}#mapGuide dt{font-weight:700;color:#21583f}#mapGuide dd{margin:3px 0 12px}#mapGuide dd:last-child{margin-bottom:0}#mapSelect{max-width:100%}#materialQuery{display:block;width:min(100%,38rem);font:inherit;padding:10px 12px;border:1px solid #718975;margin:10px 0;background:#fffef8}#matches .card span{color:#37674e}</style><main><header><canvas width="168" height="64" aria-hidden="true"></canvas><h1>麥塊指令手冊</h1><p>點一下指令，貼到遊戲聊天室後按 Enter。</p></header><div class="toolbar"><span>世界需開啟作弊或擁有指令權限。</span><div class="edition" aria-label="遊戲版本"></div></div><nav aria-label="指令分類"></nav><section id="commands"><h2></h2><p id="hint"></p><div id="mapGuide" hidden><label>探索地點　<select id="mapSelect"></select></label><dl><dt>出發必備</dt><dd></dd><dt>特殊需求與應對</dt><dd></dd><dt>在哪裡找</dt><dd></dd></dl><h3>補給與定位指令</h3></div><div id="locationSection" hidden><label>維度與類型　<select></select></label></div><div class="syntax"></div><label id="equipment">裝備套組　<select aria-label="裝備套組"></select></label><div class="grid"></div></section><section id="recipes" hidden><h2>進階合成</h2><p>選成品查看擺法，每格放一份材料，橫線代表留空。材料數量是一輪合成的用量。</p><h3>裝備與升級</h3><details><summary>附魔台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span class="empty" aria-label="空格">—</span><span>書</span><span class="empty" aria-label="空格">—</span><span>鑽石</span><span>黑曜石</span><span>鑽石</span><span>黑曜石</span><span>黑曜石</span><span>黑曜石</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製書材料指令"><b>書 × 1</b><code>/give @s book 1</code></button><button class="card ingredient" aria-label="複製鑽石材料指令"><b>鑽石 × 2</b><code>/give @s diamond 2</code></button><button class="card ingredient" aria-label="複製黑曜石材料指令"><b>黑曜石 × 4</b><code>/give @s obsidian 4</code></button></div></div></div><p>先用 3 張紙和 1 張皮革做成書。附魔台做好後，可在相隔一格的位置擺書櫃來提高附魔等級。</p></details>
 <details><summary>書櫃</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>橡木木材</span><span>橡木木材</span><span>橡木木材</span><span>書</span><span>書</span><span>書</span><span>橡木木材</span><span>橡木木材</span><span>橡木木材</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製橡木木材材料指令"><b>橡木木材 × 6</b><code>/give @s oak_planks 6</code></button><button class="card ingredient" aria-label="複製書材料指令"><b>書 × 3</b><code>/give @s book 3</code></button></div></div></div><p>每座用 3 本書。湊 15 座一般書櫃，可解鎖附魔台的最高等級選項。</p></details>
 <details><summary>鐵砧</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>鐵方塊</span><span>鐵方塊</span><span>鐵方塊</span><span class="empty" aria-label="空格">—</span><span>鐵錠</span><span class="empty" aria-label="空格">—</span><span>鐵錠</span><span>鐵錠</span><span>鐵錠</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製鐵方塊材料指令"><b>鐵方塊 × 3</b><code>/give @s iron_block 3</code></button><button class="card ingredient" aria-label="複製鐵錠材料指令"><b>鐵錠 × 4</b><code>/give @s iron_ingot 4</code></button></div></div></div><p>每個鐵方塊由 9 個鐵錠合成，從鐵錠開始共要 31 個。</p></details>
 <details><summary>鍛造台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>鐵錠</span><span>鐵錠</span><span class="empty" aria-label="空格">—</span><span>橡木木材</span><span>橡木木材</span><span class="empty" aria-label="空格">—</span><span>橡木木材</span><span>橡木木材</span><span class="empty" aria-label="空格">—</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製鐵錠材料指令"><b>鐵錠 × 2</b><code>/give @s iron_ingot 2</code></button><button class="card ingredient" aria-label="複製橡木木材材料指令"><b>橡木木材 × 4</b><code>/give @s oak_planks 4</code></button></div></div></div><p>做好後放到地上使用，可升級鑽石裝備。</p></details>
@@ -37,7 +37,7 @@ select{font:inherit;padding:6px 10px;color:#203e32;background:#fffef8;border:1px
 <details><summary>動力鐵軌 × 6</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>金錠</span><span class="empty" aria-label="空格">—</span><span>金錠</span><span>金錠</span><span>木棒</span><span>金錠</span><span>金錠</span><span>紅石粉</span><span>金錠</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製金錠材料指令"><b>金錠 × 6</b><code>/give @s gold_ingot 6</code></button><button class="card ingredient" aria-label="複製木棒材料指令"><b>木棒 × 1</b><code>/give @s stick 1</code></button><button class="card ingredient" aria-label="複製紅石粉材料指令"><b>紅石粉 × 1</b><code>/give @s redstone 1</code></button></div></div></div><p>一次產出 6 段。以紅石訊號供電後，可加速經過的礦車。</p></details>
 <h3>工作站與加工</h3><details><summary>高爐</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>鐵錠</span><span>鐵錠</span><span>鐵錠</span><span>鐵錠</span><span>熔爐</span><span>鐵錠</span><span>平滑石頭</span><span>平滑石頭</span><span>平滑石頭</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製鐵錠材料指令"><b>鐵錠 × 5</b><code>/give @s iron_ingot 5</code></button><button class="card ingredient" aria-label="複製熔爐材料指令"><b>熔爐 × 1</b><code>/give @s furnace 1</code></button><button class="card ingredient" aria-label="複製平滑石頭材料指令"><b>平滑石頭 × 3</b><code>/give @s smooth_stone 3</code></button></div></div></div><p>鵝卵石先燒成石頭，再燒一次得到平滑石頭。</p></details>
 <details><summary>釀造台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span class="empty" aria-label="空格">—</span><span>烈焰桿</span><span class="empty" aria-label="空格">—</span><span>鵝卵石</span><span>鵝卵石</span><span>鵝卵石</span><span class="empty" aria-label="空格">—</span><span class="empty" aria-label="空格">—</span><span class="empty" aria-label="空格">—</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製烈焰桿材料指令"><b>烈焰桿 × 1</b><code>/give @s blaze_rod 1</code></button><button class="card ingredient" aria-label="複製鵝卵石材料指令"><b>鵝卵石 × 3</b><code>/give @s cobblestone 3</code></button></div></div></div><p>烈焰桿來自地獄要塞的烈焰使者。額外準備烈焰粉作為釀造燃料。</p></details>
-<details><summary>講台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>橡木半磚</span><span>橡木半磚</span><span>橡木半磚</span><span class="empty" aria-label="空格">—</span><span>書櫃</span><span class="empty" aria-label="空格">—</span><span class="empty" aria-label="空格">—</span><span>橡木半磚</span><span class="empty" aria-label="空格">—</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製橡木半磚材料指令"><b>橡木半磚 × 4</b><code>/give @s oak_slab 4</code></button><button class="card ingredient" aria-label="複製書櫃材料指令"><b>書櫃 × 1</b><code>/give @s bookshelf 1</code></button></div></div></div><p>先合成書櫃。講台也可以當作圖書管理員的工作站。</p></details></section><div class="notice" role="status"></div></main>
+<details><summary>講台</summary><div class="recipeBody"><div><strong>工作台擺法</strong><div class="slots"><span>橡木半磚</span><span>橡木半磚</span><span>橡木半磚</span><span class="empty" aria-label="空格">—</span><span>書櫃</span><span class="empty" aria-label="空格">—</span><span class="empty" aria-label="空格">—</span><span>橡木半磚</span><span class="empty" aria-label="空格">—</span></div></div><div><strong>所需材料 · 點選複製指令</strong><div class="supplies"><button class="card ingredient" aria-label="複製橡木半磚材料指令"><b>橡木半磚 × 4</b><code>/give @s oak_slab 4</code></button><button class="card ingredient" aria-label="複製書櫃材料指令"><b>書櫃 × 1</b><code>/give @s bookshelf 1</code></button></div></div></div><p>先合成書櫃。講台也可以當作圖書管理員的工作站。</p></details></section><section id="materialSearch" hidden><h2>材料搜尋</h2><label for="materialQuery">輸入材料中文名稱或英文物品 ID，查手冊裡直接用到它的配方。</label><input type="search" id="materialQuery" placeholder="例如：鐵錠、紅石粉、iron_ingot" autocomplete="off"><p role="status" id="matchCount"></p><div class="grid" id="matches"></div></section><div class="notice" role="status"></div></main>
 <script>
 const $=s=>document.querySelector(s);
 const categories=[
@@ -79,6 +79,9 @@ categories[1][4].push(...[
   ['快速上弦 III · 弩','quick_charge 3'],['忠誠 III · 三叉戟','loyalty 3'],
   ['喚雷 I · 三叉戟','channeling 1'],['魚餌 III · 釣竿','lure 3']
 ].map(([name,id])=>[name,'/enchant @s '+id]));
+const oceanMaterials=items([['海洋之心 × 1','heart_of_the_sea',1],['鸚鵡螺殼 × 8','nautilus_shell',8]]);
+categories[2][2]='卡片上標有每次領取的數量，可在貼上後修改。';
+categories[2][4].unshift(...oceanMaterials);
 categories[2][4].push(...items([
   ['銅錠','copper_ingot'],['獄髓錠','netherite_ingot'],['獄髓碎片','netherite_scrap'],
   ['煤炭','coal'],['青金石','lapis_lazuli'],['石英','quartz'],['紫水晶碎片','amethyst_shard'],
@@ -95,15 +98,97 @@ categories[3][4].push(...items([
  ['製圖師 · 製圖台','cartography_table'],['製箭師 · 製箭台','fletching_table'],['漁夫 · 木桶','barrel'],
  ['牧羊人 · 紡織機','loom'],['屠夫 · 煙燻爐','smoker'],['製革師 · 鍋釜','cauldron']
 ]),['石匠 · 切石機','/give @s stonecutter 1','/give @s stonecutter_block 1']);
-categories[4][2]='指令會列出最近的座標。地獄要塞和堡壘遺跡請在地獄使用，終界城請在終界使用，其餘項目在主世界使用。';
-categories[4][4].push(...[
- ['遠古城市','structure ancient_city'],['海底神殿','structure monument'],
- ['林地府邸','structure mansion'],['沉船','structure shipwreck'],['掠奪者前哨站','structure pillager_outpost'],
- ['地獄要塞','structure fortress'],['堡壘遺跡','structure bastion_remnant'],
- ['叢林','biome jungle'],['莽原','biome savanna'],['針葉林','biome taiga'],['平原','biome plains'],
- ['櫻花林','biome cherry_grove'],['繁茂洞穴','biome lush_caves']
-].map(([name,id])=>[name,'/locate '+id]));
-categories[4][4].push(['終界城','/locate structure end_city']);
+const locationGroups=[
+  {label:'主世界｜建築與寶藏',type:'structure',places:[
+    ["最近的村莊","#minecraft:village","village"],
+    ["要塞（終界傳送門）","stronghold"],
+    ["廢棄礦坑","mineshaft"],
+    ["遠古城市","ancient_city"],
+    ["海底神殿","monument"],
+    ["林地府邸","mansion"],
+    ["沉船","shipwreck"],
+    ["掠奪者前哨站","pillager_outpost"],
+    ["試煉密室","trial_chambers"],
+    ["古道遺跡","trail_ruins"],
+    ["埋藏的寶藏","buried_treasure"],
+    ["海底廢墟","#minecraft:ocean_ruin","ruins"],
+    ["廢棄傳送門","#minecraft:ruined_portal","ruined_portal"],
+    ["沙漠金字塔","desert_pyramid","temple"]
+  ]},
+  {label:'主世界｜森林與平原',type:'biome',places:[
+    ["森林","forest"],
+    ["叢林","jungle"],
+    ["莽原","savanna"],
+    ["莽原高原","savanna_plateau"],
+    ["針葉林","taiga"],
+    ["平原","plains"],
+    ["向日葵平原","sunflower_plains"],
+    ["櫻花林","cherry_grove"],
+    ["竹林","bamboo_jungle"],
+    ["花卉森林","flower_forest"],
+    ["樺木林","birch_forest"],
+    ["黑森林","dark_forest","roofed_forest"],
+    ["蒼白之園","pale_garden"],
+    ["蘑菇島","mushroom_fields","mushroom_island"],
+    ["草甸","meadow"]
+  ]},
+  {label:'主世界｜海洋與濕地',type:'biome',places:[
+    ["海洋","ocean"],
+    ["深海","deep_ocean"],
+    ["暖海（珊瑚礁）","warm_ocean"],
+    ["溫海","lukewarm_ocean"],
+    ["冷海","cold_ocean"],
+    ["冰凍海洋","frozen_ocean"],
+    ["冰凍深海","deep_frozen_ocean"],
+    ["深冷海","deep_cold_ocean"],
+    ["河流","river"],
+    ["冰凍河流","frozen_river"],
+    ["海灘","beach"],
+    ["沼澤","swamp","swampland"],
+    ["紅樹林沼澤","mangrove_swamp"]
+  ]},
+  {label:'主世界｜山地、沙漠與洞穴',type:'biome',places:[
+    ["沙漠","desert"],
+    ["惡地（陶土）","badlands","mesa"],
+    ["侵蝕惡地","eroded_badlands","mesa_bryce"],
+    ["雪原","snowy_plains","ice_plains"],
+    ["冰刺平原","ice_spikes","ice_plains_spikes"],
+    ["雪坡","snowy_slopes"],
+    ["冰封山峰","frozen_peaks"],
+    ["鋸齒山峰","jagged_peaks"],
+    ["裸岩山峰","stony_peaks"],
+    ["山林","grove"],
+    ["繁茂洞穴","lush_caves"],
+    ["鐘乳石洞窟","dripstone_caves"],
+    ["深淵（幽匿方塊）","deep_dark"]
+  ]},
+  {label:'地獄｜建築',type:'structure',places:[
+    ["地獄要塞","fortress"],
+    ["堡壘遺跡","bastion_remnant"],
+    ["地獄廢棄傳送門","ruined_portal_nether","ruined_portal"]
+  ]},
+  {label:'地獄｜生態域',type:'biome',places:[
+    ["地獄荒地","nether_wastes","hell"],
+    ["靈魂砂谷","soul_sand_valley","soulsand_valley"],
+    ["緋紅森林","crimson_forest"],
+    ["扭曲森林","warped_forest"],
+    ["玄武岩三角洲","basalt_deltas"]
+  ]},
+  {label:'終界｜終界城',type:'structure',places:[
+    ["終界城","end_city"]
+  ]}
+];
+const locationSelect=$('#locationSection select');
+locationGroups.forEach(({label},i)=>locationSelect.add(new Option(label,i)));
+locationSelect.onchange=render;
+function locationCards(){
+  const {type,places}=locationGroups[Number(locationSelect.value)];
+  return places.map(([label,java,bedrock=java])=>{
+    const name=edition && bedrock==='temple'?'神廟類（可能找到沙漠金字塔、叢林神廟、沼澤小屋或雪屋）':label;
+    return [name,'/locate '+type+' '+java,'/locate '+type+' '+(type==='biome'?'minecraft:':'')+bedrock];
+  });
+}
+categories[4][2]='先選維度與類型，再點卡片複製。請在所選維度執行；找鞘翅時可先定位終界城，再查看是否附有終界船。';
 let chosenSet=0;
 function renderSetPicker(){
   const picker=$('#equipment');
@@ -140,13 +225,89 @@ for (const [type,label] of [['potion','飲用'],['splash_potion','飛濺']]) {
   }
 }
 categories.push(['補給與藥水','補給與藥水','前兩張是金蘋果。急救用治療，持續回血用回復；飲用型自己喝，飛濺型可丟向自己腳邊或隊友。Java 版藥水指令適用 1.20.5 起。','/give @s 物品ID 數量',supplyCards]);
+
+const maps = [
+  {
+    name:'水下｜沉船與海底神殿',
+    bring:'先帶水下呼吸藥水和食物，長途潛水多備一瓶。夜視方便找入口，深海漫遊讓你在水中移動更快。進海底神殿前，可把三叉戟拿在主手，加上穿刺 V。Java 版對深海守衛等水生生物有額外傷害；基岩版對碰到水或正在淋雨的目標有額外傷害。',
+    special:'沉船可以先找寶箱。進神殿時記住入口，遠古深海守衛會施加挖掘疲勞，優先沿走廊探索。牛奶能清除疲勞，也會清掉水下呼吸；先回到有空氣的地方再喝，重新補藥後才下潛。',
+    where:'找海洋之心：先到沉船或海底廢墟找藏寶圖，照紅色 X 挖出埋藏的寶箱。把海洋之心放工作台中央，周圍排 8 個鸚鵡螺殼，就能做海靈核心。在主世界定位；製圖師販售的海洋探險家地圖也能帶你找神殿。',
+    commands:[...oceanMaterials,['找埋藏的寶藏','/locate structure buried_treasure'],supply('long_water_breathing'),supply('long_night_vision'),...items([['牛排 × 32','cooked_beef',32],['牛奶桶','milk_bucket'],['三叉戟','trident']]),['穿刺 V · 手持三叉戟','/enchant @s impaling 5'],['深海漫遊 III · 手持靴子','/enchant @s depth_strider 3'],['找沉船','/locate structure shipwreck'],['找海底神殿','/locate structure monument']]
+  },{
+    name:'地獄｜地獄要塞與堡壘遺跡',
+    bring:'帶抗火藥水、打火石、鵝卵石和食物。穿一件金裝即可讓一般豬布林在未受激怒時保持中立；其他部位可穿防護較高的盔甲。',
+    special:'在主世界用至少 10 塊黑曜石圍出內側寬 2 格、高 3 格的直立門框，再用打火石點內側。進門先記下回程座標。地獄倒出的水會蒸發，用床會爆炸。堡壘裡的豬布林蠻兵會直接攻擊；在一般豬布林附近開箱或挖金也會激怒牠們。',
+    where:'進入地獄後再定位。找烈焰桿去地獄要塞；找獄髓升級模板去堡壘遺跡。',
+    commands:[supply('long_fire_resistance'),...items([['金靴子','golden_boots'],['打火石','flint_and_steel'],['黑曜石 × 10','obsidian',10],['鵝卵石 × 64','cobblestone',64],['牛排 × 32','cooked_beef',32]]),['找地獄要塞','/locate structure fortress'],['找堡壘遺跡','/locate structure bastion_remnant']]
+  },{
+    name:'終界｜終界龍與終界城',
+    bring:'在主世界先找要塞，用終界之眼補滿傳送門的空框，最多需要 12 顆。帶弓箭、近戰武器、方塊、食物和緩降藥水；終界珍珠可用來穿過終界折躍門。',
+    special:'先在主世界要塞附近的床設定重生點。進終界後先摧毀會替龍回血的終界水晶，再打龍。緩降能應付被龍擊飛或界伏蚌造成的高空墜落，但掉進虛空仍會死亡。找鞘翅要去有終界船的終界城。',
+    where:'「找要塞」在主世界用；「找終界城」在終界用。擊敗終界龍後可經折躍門前往外島。',
+    commands:[...items([['終界之眼 × 16','ender_eye',16],['弓','bow'],['箭 × 64','arrow',64],['鑽石劍','diamond_sword'],['鵝卵石 × 64','cobblestone',64],['終界珍珠 × 16','ender_pearl',16],['牛排 × 32','cooked_beef',32]]),supply('long_slow_falling'),['找要塞 · 主世界','/locate structure stronghold'],['找終界城 · 終界','/locate structure end_city']]
+  }
+];
+function supply(effect){
+  return supplyCards.find(([,java])=>java.startsWith('/give @s potion[')&&java.includes('"minecraft:'+effect+'"'));
+}
+const mapCategory = categories.length;
+categories.push(['地圖攻略','地圖攻略','','',[]]);
+function showMap(index){
+  const map=maps[index];
+  const guide=$('#mapGuide');
+  guide.querySelectorAll('dd').forEach((element,i)=>element.textContent=[map.bring,map.special,map.where][i]);
+  return map.commands;
+}
+const mapSelect=$('#mapSelect');
+maps.forEach((map,i)=>mapSelect.add(new Option(map.name,i)));
+mapSelect.onchange=render;
+
 let edition=1,group=0,timer;
 function controls(selector,labels,selected,change){const target=$(selector);target.replaceChildren();labels.forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',i===selected);b.onclick=()=>{change(i);render();$(selector).children[i].focus()};target.append(b)})}
-function render(){controls('.edition',['Java 版','基岩版'],edition,i=>edition=i);controls('nav',[...categories.map(c=>c[0]),"進階合成"],group,i=>group=i);
-const recipeMode=group===categories.length;$("#commands").hidden=recipeMode;$("#recipes").hidden=!recipeMode;if(recipeMode)return;renderSetPicker();const [,title,hint,syntax,examples]=categories[group];const rows=group===0?equipmentSets[chosenSet][1]:examples;$('h2').textContent=title;$('#hint').textContent=hint;$('.syntax').textContent='基本語法　'+syntax;$('.grid').replaceChildren();
+function render(){controls('.edition',['Java 版','基岩版'],edition,i=>edition=i);controls('nav',[...categories.map(c=>c[0]),"進階合成","材料搜尋"],group,i=>group=i);
+const recipeMode=group===categories.length;const searchMode=group===categories.length+1;$("#commands").hidden=recipeMode||searchMode;$("#recipes").hidden=!recipeMode;$("#materialSearch").hidden=!searchMode;if(searchMode){searchMaterials();return}if(recipeMode)return;renderSetPicker();const [,title,hint,syntax,examples]=categories[group];const isMap=group===mapCategory;$("#mapGuide").hidden=!isMap;$(".syntax").hidden=isMap;const isLocation=group===4;$("#locationSection").hidden=!isLocation;const rows=isLocation?locationCards():isMap?showMap(Number(mapSelect.value)):group===0?equipmentSets[chosenSet][1]:examples;$('h2').textContent=title;$('#hint').textContent=hint;$('.syntax').textContent='基本語法　'+syntax;$('.grid').replaceChildren();
 for(const [name,java,bedrock] of rows){const command=edition&&bedrock?bedrock:java;const card=document.createElement('button');card.className='card';card.innerHTML='<b></b><code></code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8h12v13H8zM16 5V3H4v14h1"/></svg>';card.querySelector('b').textContent=name;card.querySelector('code').textContent=command;card.setAttribute('aria-label','複製'+name+'指令');card.onclick=()=>copy(command,card);$('.grid').append(card)}}
 async function copy(command,card){let message='已複製 '+card.querySelector('b').textContent+' 指令';try{await navigator.clipboard.writeText(command)}catch{const range=document.createRange();range.selectNodeContents(card.querySelector('code'));const selection=getSelection();selection.removeAllRanges();selection.addRange(range);try{if(!document.execCommand('copy'))throw Error();selection.removeAllRanges()}catch{message='已選取指令，請按 Ctrl+C 複製'}}$('.notice').textContent=message;clearTimeout(timer);timer=setTimeout(()=>$('.notice').textContent='',2400)}
 document.querySelectorAll(".ingredient").forEach(card=>{card.onclick=()=>copy(card.querySelector("code").textContent,card)});
+const materialRecipes = Array.from(document.querySelectorAll('#recipes details'), detail => ({
+  detail,
+  title: detail.querySelector('summary').textContent,
+  materials: Array.from(detail.querySelectorAll('.ingredient'), card => ({
+    name: card.querySelector('b').textContent.split(' × ')[0],
+    amount: card.querySelector('b').textContent,
+    id: card.querySelector('code').textContent.split(' ')[2]
+  }))
+}));
+function searchMaterials(){
+  const query=$('#materialQuery').value.normalize('NFKC').trim().toLowerCase().replace(/^minecraft:/,'').replace(/\s+/g,'_');
+  const results=$('#matches');
+  results.replaceChildren();
+  if(!query){$('#matchCount').textContent='可查 '+materialRecipes.length+' 張配方。';return}
+  // 完整名稱優先，避免查「鑽石」時混入需要鑽石裝備的配方。
+  const exact=m=>m.name===query||m.id===query;
+  const useExact=materialRecipes.some(recipe=>recipe.materials.some(exact));
+  for(const recipe of materialRecipes){
+    const found=recipe.materials.filter(m=>useExact?exact(m):m.name.includes(query)||m.id.includes(query));
+    if(!found.length)continue;
+    const button=document.createElement('button');
+    button.className='card';
+    const title=document.createElement('b');
+    title.textContent=recipe.title;
+    const amount=document.createElement('span');
+    amount.textContent=found.map(m=>m.amount).join('、');
+    button.append(title,amount);
+    button.onclick=()=>{
+      group=categories.length;
+      render();
+      recipe.detail.open=true;
+      recipe.detail.querySelector('summary').focus({preventScroll:true});
+      recipe.detail.scrollIntoView({block:'start'});
+    };
+    results.append(button);
+  }
+  $('#matchCount').textContent=results.childElementCount?'找到 '+results.childElementCount+' 張配方，點成品查看完整擺法。':'手冊裡找不到這項材料的配方。可以試試較短的材料名稱。';
+}
+$('#materialQuery').addEventListener('input',searchMaterials);
 const ctx=$('canvas').getContext('2d');
 function block(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
 for(let i=0;i<42;i++){const hill=Math.round(29+7*Math.cos(i*.29));block(i*4,hill,4,64-hill,'#2d5646');const near=Math.round(44+5*Math.sin(i*.23));block(i*4,near,4,64-near,'#608457');block(i*4,near,4,2,'#91ab6b')}
